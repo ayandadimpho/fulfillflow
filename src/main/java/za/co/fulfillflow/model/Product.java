@@ -11,4 +11,16 @@ public class Product {
         this.quantity = quantity;
 
     }
+
+    public String getName() {
+        return name;
+    }
+
+    public double getAmount() {
+        return amount;
+    }
+
+    public int getQuantity() {
+        return quantity;
+    }
 }
