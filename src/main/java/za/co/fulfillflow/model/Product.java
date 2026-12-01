@@ -2,13 +2,13 @@ package za.co.fulfillflow.model;
 
 public class Product {
     private String name;
-    private double amount;
-    private int quantity;
+    private double price;
+    private int stockQuantity;
 
-    public Product(String name, double amount, int quantity){
+    public Product(String name, double price, int stockQuantity){
         this.name = name;
-        this.amount = amount;
-        this.quantity = quantity;
+        this.price =  price;
+        this.stockQuantity = stockQuantity;
 
     }
 
@@ -16,11 +16,11 @@ public class Product {
         return name;
     }
 
-    public double getAmount() {
-        return amount;
+    public double getPrice() {
+        return price;
     }
 
-    public int getQuantity() {
-        return quantity;
+    public int getStockQuantity() {
+        return stockQuantity;
     }
 }
